@@ -1,11 +1,3 @@
-"""
-Online Cat Mediapipe Program - MeowCV
-
-
-A openCV program that detects faces and displays Tiktok cats.
-
-"""
-
 import cv2
 import mediapipe as mp
 import os
